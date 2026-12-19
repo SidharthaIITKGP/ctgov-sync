@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+
+  test-sqlite:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked
+      - run: uv run pytest
+
+  # The same suite against a real PostgreSQL, so the dialect-specific upsert is exercised.
+  test-postgres:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: ctgov
+          POSTGRES_PASSWORD: ctgov
+          POSTGRES_DB: ctgov_test
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U ctgov" --health-interval 2s --health-timeout 3s
+          --health-retries 15
+    env:
+      CTGOV_TEST_DATABASE_URL: postgresql+psycopg://ctgov:ctgov@localhost:5432/ctgov_test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked --extra postgres
+      - run: uv run pytest

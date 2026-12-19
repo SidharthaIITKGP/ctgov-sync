@@ -1,0 +1,23 @@
+# Optional PostgreSQL for running against a server database instead of SQLite.
+#   docker compose up -d
+#   export DATABASE_URL=postgresql+psycopg://ctgov:ctgov@localhost:5433/ctgov
+#   uv sync --extra postgres && uv run ctgov sync
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ctgov
+      POSTGRES_PASSWORD: ctgov
+      POSTGRES_DB: ctgov
+    ports:
+      - "5433:5432"  # 5433 so it does not collide with a local Postgres
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ctgov"]
+      interval: 2s
+      timeout: 3s
+      retries: 15
+
+volumes:
+  pgdata:
