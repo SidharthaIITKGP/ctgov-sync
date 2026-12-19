@@ -1,0 +1,1209 @@
+{
+ "studies": [
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT00623415",
+     "orgStudyIdInfo": {
+      "id": "2006-005262-39"
+     },
+     "organization": {
+      "fullName": "Charite University, Berlin, Germany",
+      "class": "OTHER"
+     },
+     "briefTitle": "Flupirtine as Oral Treatment in Multiple Sclerosis",
+     "officialTitle": "Multicentric, Prospective, Double Blind, Randomized/Stratified, Placebo-controlled Pilot-study for Evaluation of Safety and Efficacy of Flupirtine add-on to Interferon-β1b on Neurodegeneration in Patients With Relapsing Remitting Multiple Sclerosis",
+     "acronym": "FLORIMS"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2017-12",
+     "overallStatus": "TERMINATED",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2007-12"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2012-11",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2012-11",
+      "type": "ACTUAL"
+     },
+     "studyFirstSubmitDate": "2008-02-15",
+     "studyFirstSubmitQcDate": "2008-02-15",
+     "studyFirstPostDateStruct": {
+      "date": "2008-02-26",
+      "type": "ESTIMATED"
+     },
+     "lastUpdateSubmitDate": "2018-03-19",
+     "lastUpdatePostDateStruct": {
+      "date": "2018-03-20",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "responsibleParty": {
+      "oldNameTitle": "Charite University, Berlin, Germany",
+      "oldOrganization": "Charite University, Berlin, Germany"
+     },
+     "leadSponsor": {
+      "name": "Charite University, Berlin, Germany",
+      "class": "OTHER"
+     },
+     "collaborators": [
+      {
+       "name": "Bayer",
+       "class": "INDUSTRY"
+      }
+     ]
+    },
+    "oversightModule": {
+     "oversightHasDmc": true
+    },
+    "descriptionModule": {
+     "briefSummary": "Flupirtine, a non-opioid analgesic drug, that has been shown to have additional neuroprotective functions, is given twice daily as an oral medication in patients with relapsing remitting multiple sclerosis over a period of 12 months. Neuroprotection is assessed by magnetic resonance imaging, magnetic resonance spectroscopy, optical coherence tomography, and clinical examination."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Relapsing Remitting Multiple Sclerosis"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE2"
+     ],
+     "designInfo": {
+      "allocation": "RANDOMIZED",
+      "interventionModel": "PARALLEL",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "TRIPLE",
+       "whoMasked": [
+        "PARTICIPANT",
+        "INVESTIGATOR",
+        "OUTCOMES_ASSESSOR"
+       ]
+      }
+     },
+     "enrollmentInfo": {
+      "count": 30,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "Verum",
+       "type": "ACTIVE_COMPARATOR",
+       "description": "flupirtine + interferon beta 1b",
+       "interventionNames": [
+        "Drug: Flupirtine"
+       ]
+      },
+      {
+       "label": "Placebo",
+       "type": "PLACEBO_COMPARATOR",
+       "description": "placebo + interferon beta 1b",
+       "interventionNames": [
+        "Drug: Placebo"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "Flupirtine",
+       "description": "300 mg daily (divided in two doses)",
+       "armGroupLabels": [
+        "Verum"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Placebo",
+       "description": "twice daily",
+       "armGroupLabels": [
+        "Placebo"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Cumulative number of new T2-hypertensive lesions on cranial magnetic resonance imaging (MRI)",
+       "timeFrame": "12 months"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "Cerebral atrophy (brain parenchymal fraction)",
+       "timeFrame": "12 months"
+      },
+      {
+       "measure": "Number of new and total gadolinium(Gd)-enhancing lesions",
+       "timeFrame": "12 months"
+      },
+      {
+       "measure": "Disease progression (measured by Expanded Disability Status (EDSS), Multiple Sclerosis Functional Composite (MSFC))",
+       "timeFrame": "12 months"
+      },
+      {
+       "measure": "Retinal nerve fiber layer thickness, assessed by Optical coherence tomography",
+       "timeFrame": "12 months"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Relapsing-remitting MS according to the revised McDonald-Criteria (2005)\n* EDSS ≤ 4.0\n* Stable treatment with Interferon-β1b for at least 6 months\n* Sufficient birth control (Pearl-Index \\<1)\n\nExclusion Criteria:\n\n* Any other MS-course than RRMS\n* Clinically relevant gastrointestinal disease\n* Clinically relevant pulmonary, cardiological, infectious or CNS-disease\n* Clinically relevant disease of liver or bile system, pathological value for transaminases, gamma-GT or bilirubin.\n* Hepatitis (except uncomplicated hepatitis A with complete remission\n* Clinically relevant dysfunction of kidneys (creatinine \\>180 µmol/l) or bone marrow (HB \\< 8.5 g/dl, WBC \\< 2.5/nl thrombocytes \\< 125/nl)\n* Myasthenia gravis\n* Oral anticoagulation (phenprocoumon)\n* Treatment with carbamazepine or paracetamol\n* Drug or alcohol abuse\n* Pregnancy or lactation period\n* Treatment at any time before or during study with complete lymphoradiation, monoclonal antibodies (e.g. anti-CD4, Campath 1H, natalizumab), mitoxantrone, cyclophosphamide, cyclosporin, azathioprine\n* Treatment within 6 months before randomization with any other immunomodulatory substance than interferon-β1b or intravenous methylprednisolone",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "maximumAge": "60 Years",
+     "stdAges": [
+      "ADULT"
+     ]
+    },
+    "contactsLocationsModule": {
+     "overallOfficials": [
+      {
+       "name": "Friedemann Paul, MD",
+       "affiliation": "NeuroCure Clinical Research Center, Charité Berlin, Germany",
+       "role": "PRINCIPAL_INVESTIGATOR"
+      }
+     ],
+     "locations": [
+      {
+       "facility": "NeuroCure Clinical Research Center, Charité Berlin",
+       "city": "Berlin",
+       "zip": "10117",
+       "country": "Germany",
+       "geoPoint": {
+        "lat": 52.52437,
+        "lon": 13.41053
+       }
+      },
+      {
+       "facility": "Carl-Thiem-Clinic Cottbus",
+       "city": "Cottbus",
+       "zip": "03048",
+       "country": "Germany",
+       "geoPoint": {
+        "lat": 51.75769,
+        "lon": 14.32888
+       }
+      },
+      {
+       "facility": "University of Göttingen, Department of Neurology",
+       "city": "Göttingen",
+       "zip": "37075",
+       "country": "Germany",
+       "geoPoint": {
+        "lat": 51.53443,
+        "lon": 9.93228
+       }
+      },
+      {
+       "facility": "University of Ulm, Department of Neurology",
+       "city": "Ulm",
+       "country": "Germany",
+       "geoPoint": {
+        "lat": 48.39841,
+        "lon": 9.99155
+       }
+      }
+     ]
+    }
+   },
+   "derivedSection": {
+    "miscInfoModule": {
+     "versionHolder": "2026-12-18"
+    },
+    "conditionBrowseModule": {
+     "meshes": [
+      {
+       "id": "D020529",
+       "term": "Multiple Sclerosis, Relapsing-Remitting"
+      }
+     ],
+     "ancestors": [
+      {
+       "id": "D009103",
+       "term": "Multiple Sclerosis"
+      },
+      {
+       "id": "D020278",
+       "term": "Demyelinating Autoimmune Diseases, CNS"
+      },
+      {
+       "id": "D020274",
+       "term": "Autoimmune Diseases of the Nervous System"
+      },
+      {
+       "id": "D009422",
+       "term": "Nervous System Diseases"
+      },
+      {
+       "id": "D003711",
+       "term": "Demyelinating Diseases"
+      },
+      {
+       "id": "D001327",
+       "term": "Autoimmune Diseases"
+      },
+      {
+       "id": "D007154",
+       "term": "Immune System Diseases"
+      }
+     ]
+    },
+    "interventionBrowseModule": {
+     "meshes": [
+      {
+       "id": "C034161",
+       "term": "flupirtine"
+      }
+     ]
+    }
+   },
+   "hasResults": false
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT00640328",
+     "nctIdAliases": [
+      "NCT01526993"
+     ],
+     "orgStudyIdInfo": {
+      "id": "115102"
+     },
+     "organization": {
+      "fullName": "GlaxoSmithKline",
+      "class": "INDUSTRY"
+     },
+     "briefTitle": "Ofatumumab Dose-finding in Relapsing Remitting Multiple Sclerosis (RRMS) Patients",
+     "officialTitle": "A Double-blind, Randomized, Placebo Controlled, Multicenter, Dose-finding Trial of Ofatumumab in Relapsing Remitting Multiple Sclerosis (RRMS) Patients",
+     "acronym": "OMS115102"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2017-03",
+     "overallStatus": "COMPLETED",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2008-05"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2010-05",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2011-10",
+      "type": "ACTUAL"
+     },
+     "studyFirstSubmitDate": "2008-03-18",
+     "studyFirstSubmitQcDate": "2008-03-18",
+     "studyFirstPostDateStruct": {
+      "date": "2008-03-21",
+      "type": "ESTIMATED"
+     },
+     "resultsFirstSubmitDate": "2012-11-01",
+     "resultsFirstSubmitQcDate": "2012-12-03",
+     "resultsFirstPostDateStruct": {
+      "date": "2012-12-04",
+      "type": "ESTIMATED"
+     },
+     "lastUpdateSubmitDate": "2017-03-13",
+     "lastUpdatePostDateStruct": {
+      "date": "2017-04-11",
+      "type": "ACTUAL"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "responsibleParty": {
+      "type": "SPONSOR"
+     },
+     "leadSponsor": {
+      "name": "GlaxoSmithKline",
+      "class": "INDUSTRY"
+     }
+    },
+    "oversightModule": {
+     "oversightHasDmc": true
+    },
+    "descriptionModule": {
+     "briefSummary": "The trial consists of a dose escalation, to establish the safety of ofatumumab in RRMS patients. A 48-week treatment period followed by an individualized follow-up period until normalization of peripheral B-cell counts or Immunoglobulin G (IgG) levels.",
+     "detailedDescription": "The trial consists of two phases, a 48 week treatment period, followed by an individualized treatment period of up to two years.\n\nPatients are treated in cohorts of increasing doses (100 mg, 300 mg and 700 mg) with 12 patients in each dose cohort. Within each cohort patients are randomized asymmetrically in a 2:1 ratio such that eight patients will receive ofatumumab and four patients will receive placebo. After 24 weeks the patients randomized to placebo will be treated with the active dose for the cohort. For blinding purposes, patients randomized to the active dose will be treated with placebo after 24 weeks. Thus, each patient will receive two administrations of trial product with 24 weeks follow-up resulting in a total treatment period of 48 weeks duration. An Independent Data Monitoring Committee (IDMC) will review and evaluate the safety data of each cohort, a minimum of 4 weeks data including the week 4 Magnetic Resonance Imaging (MRI) from at least 10 patients, to consider if progression to the next higher dose cohort is acceptable.\n\nThe trial product is administered as two infusions separated by two weeks. Clinical assessment and Gadolinium enhanced (Gd-enhanced) MRI scan will be performed at weeks -4, 0, 2, 4, and every 4 weeks until week 48. The MRI scan at week 2 is carried out for safety assessment prior to administering the second infusion in the first treatment course. When patients in all dose cohorts have been dosed and have had week 4 MRI scans performed, an IDMC will review all available safety data.\n\nAfter completion of week 48 patients will be followed to monitor B-cell and IgG normalization. B-cell levels will be monitored every 12 weeks until CD19+ cells have returned to baseline level (Visit 3) or normalized level. If the B-cell levels are not normalized after two years the patient should be followed until either the IgG or the B-cell levels are normalized (see Section 9.2.4 for details). During this period Gd-enhanced MRI follow up scans will be performed every 12 weeks to evaluate potential rebound, safety and for Progressive Multifocal Leukoencephalopathy (PML) monitoring."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Multiple Sclerosis"
+     ],
+     "keywords": [
+      "relapsing forms of multiple sclerosis",
+      "ofatumumab",
+      "multiple sclerosis"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE2"
+     ],
+     "designInfo": {
+      "allocation": "RANDOMIZED",
+      "interventionModel": "CROSSOVER",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "QUADRUPLE",
+       "whoMasked": [
+        "PARTICIPANT",
+        "CARE_PROVIDER",
+        "INVESTIGATOR",
+        "OUTCOMES_ASSESSOR"
+       ]
+      }
+     },
+     "enrollmentInfo": {
+      "count": 38,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "Cohort 1.1",
+       "type": "EXPERIMENTAL",
+       "description": "100mg ofatumumab then placebo",
+       "interventionNames": [
+        "Drug: Ofatumumab 100",
+        "Drug: Placebo"
+       ]
+      },
+      {
+       "label": "Cohort 1.2",
+       "type": "EXPERIMENTAL",
+       "description": "placebo then 100mg ofatumumab",
+       "interventionNames": [
+        "Drug: Ofatumumab 100",
+        "Drug: Placebo"
+       ]
+      },
+      {
+       "label": "Cohort 2.1",
+       "type": "EXPERIMENTAL",
+       "description": "300mg ofatumumab then placebo",
+       "interventionNames": [
+        "Drug: Ofatumumab 300",
+        "Drug: Placebo"
+       ]
+      },
+      {
+       "label": "Cohort 2.2",
+       "type": "EXPERIMENTAL",
+       "description": "placebo then 300mg ofatumumab",
+       "interventionNames": [
+        "Drug: Ofatumumab 300",
+        "Drug: Placebo"
+       ]
+      },
+      {
+       "label": "Cohort 3.1",
+       "type": "EXPERIMENTAL",
+       "description": "700mg ofatumumab then placebo",
+       "interventionNames": [
+        "Drug: Ofatumumab 700",
+        "Drug: Placebo"
+       ]
+      },
+      {
+       "label": "Cohort 3.2",
+       "type": "EXPERIMENTAL",
+       "description": "placebo then 700mg ofatumumab",
+       "interventionNames": [
+        "Drug: Ofatumumab 700",
+        "Drug: Placebo"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "Ofatumumab 100",
+       "description": "100mg",
+       "armGroupLabels": [
+        "Cohort 1.1",
+        "Cohort 1.2"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Ofatumumab 300",
+       "description": "300mg",
+       "armGroupLabels": [
+        "Cohort 2.1",
+        "Cohort 2.2"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Ofatumumab 700",
+       "description": "700mg",
+       "armGroupLabels": [
+        "Cohort 3.1",
+        "Cohort 3.2"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Placebo",
+       "description": "matching placebo",
+       "armGroupLabels": [
+        "Cohort 1.1",
+        "Cohort 1.2",
+        "Cohort 2.1",
+        "Cohort 2.2",
+        "Cohort 3.1",
+        "Cohort 3.2"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Number of Participants With Any Adverse Event",
+       "description": "An Adverse Event (AE) is defined as any untoward medical occurrence in a participant administered a pharmaceutical product and which does not necessarily have a causal relationship with this treatment. A list of all adverse events is reported in the \"Other (Non-Serious) Adverse Events\" section. Non-serious AEs were not collected during the Individualized Follow-up Period.",
+       "timeFrame": "First Treatment Period (FTP): From Visit 3 (Week 0) up to Visit 10 (Week 24); Second Treatment Period (STP): From Visit 10 (Week 24) up to Visit 17 (Week 48); IFUP: up to Visit 26 (Week 104)"
+      },
+      {
+       "measure": "Number of Participants With the Indicated Critical Adverse Events (CAEs)",
+       "description": "A CAE=treatment-related (TR) grade (G) \\>=3 AE on day of infusion (inf.) preventing inf. to be resumed, a TR G 3 bronchospasm during 1 inf., an AE whose severity becomes G 3 for the third time during 1 inf., infections reported as serious, a TR neurological event consistent with progressive multifocal leukoencephalopathy (PML), any malignancy, and any fatal adverse drug reaction. AE severity (assessed as G 1-5) was classified using the Common Terminology Criteria for Adverse Events v3.0: G 1=mild AE; G 2=moderate AE; G 3=severe AE; G 4=life-threatening or disabling AE; G 5=death related to AE.",
+       "timeFrame": "FTP: From Visit 3 (Week 0) up to Visit 10 (Week 24); STP: From Visit 10 (Week 24) up to Visit 17 (Week 48); IFUP: up to Visit 26 (Week 104)"
+      },
+      {
+       "measure": "Number of Participants With Negative or Unconfirmed Human Anti-human Antibodies (HAHA) in Which Concentrations of Ofa Were Below 500 Nanograms Per Milliliter (ng/ml)",
+       "description": "Participants are checked for negative (or a lack of) HAHA at Baseline, and then throughout the study, to ensure that the investigational product is not causing HAHA development. Participants with concentrations of Ofa that are missing or are above 500 nanograms per milliliter (ng/mL) are considered to have unconfirmed HAHA results.",
+       "timeFrame": "Visit 3 (Week 0), Visit 10 (Week 24), Visit 17 (Week 48) or early withdrawal (EW), and Visit 26 (Week 104)"
+      },
+      {
+       "measure": "Number of Participants With Abnormal Physical Examination Findings",
+       "description": "The investigator performed the physical examination, which included but was not limited to: general appearance and the following body systems: lymph nodes, mouth and throat, lungs, cardiovascular, abdomen, extremities, muscular-skeletal, neurological (apart from multiple sclerosis \\[a brain and spinal cord disease\\]), and skin. All abnormal clinically relevant findings such as vein problems (venous varices), disorder of the vertebral column (vertebropathy), increased hearing loss, post operative mark (scar), and chronic skin disorder with no sweat and itching (anhidrotic eczema) were reported.",
+       "timeFrame": "FTP: From Visit 3 (Week 0) up to Visit 10 (Week 24); STP: From Visit 10 (Week 24) up to Visit 17 (Week 48); IFUP: up to Visit 26 (Week 104)"
+      },
+      {
+       "measure": "Change From Baseline (Week 0 for the FTP, Week 24 for the STP, and Week 0 for the IFUP) in Basophils, Eosinophils, Leukocytes, Monocytes, Lymphocytes, Neutrophils, and Platelet Count at Week 24 (FTP), Week 48 (STP), and Week 104 (IFUP)",
+       "description": "Blood samples of participants were collected for hematology assessment. Change from Baseline (Week 0 for the FTP, Week 24 for the STP, and Week 0 for the IFUP) in basophils, eosinophils, leukocytes, monocytes, lymphocytes, neutrophils, and platelets count was calculated as the value at Visit 10 (Week 24) for the FTP, the value at Visit 17 (Week 48) for the STP, and the value at Week 104 for the IFUP minus the value at Baseline.",
+       "timeFrame": "FTP: Visit 3 (Week 0) and Visit 10 (Week 24); STP: Visit 10 (Week 24) and Visit 17 (Week 48); IFUP: Visit 26 (Week 104)"
+      },
+      {
+       "measure": "Change From Baseline (Week 0 for the FTP, Week 24 for the STP, and Week 0 for the IFUP) in Erythrocyte Count at Week 24 (FTP), Week 48 (STP), and Week 104 (IFUP)",
+       "description": "Blood samples of participants were collected for assessment of erythrocyte count. Change from Baseline (Week 0 for the FTP, Week 24 for the STP, and Week 0 for the IFUP) in erythrocyte count was calculated as the value at Visit 10 (Week 24) for the FTP, the value at Visit 17 (Week 48) for the STP, and the value at Visit 26 (Week 104) for the IFUP minus the value at Baseline.",
+       "timeFrame": "FTP: Visit 3 (Week 0) and Visit 10 (Week 24); STP: Visit 10 (Week 24) and Visit 17 (Week 48); IFUP: Visit 26 (Week 104)"
+      },
+      {
+       "measure": "Change From Baseline (Week 0 for the FTP, Week 24 for the STP, and Week 0 for the IFUP) in Hematocrit at Week 24 (FTP), Week 48 (STP), and Week 104 (IFUP)",
+       "description": "Blood samples of participants were collected for hematocrit assessment. Hematocrit is the percentage of blood volume (BV) that is occupied by red blood cells (RBCs). Change from Baseline (Week 0 for the FTP, Week 24 for the STP, and Week 0 for the IFUP) in hematocrit was calculated as the value at Visit 10 (Week 24) for the FTP, the value at Visit 17 (Week 48) for the STP, and the value at Visit 26 (Week 104) for the IFUP minus the value at Baseline. Hematocrit is measured as a percentage, i.e., volume (V) of red blood cells per volume of blood.",
+       "timeFrame": "FTP: Visit 3 (Week 0) and Visit 10 (Week 24); STP: Visit 10 (Week 24) and Visit 17 (Week 48); IFUP: Visit 26 (Week 104)"
+      },
+      {
+       "measure": "Change From Baseline (Week 0 for the FTP, Week 24 for the STP, and Week 0 for the IFUP) in Hemoglobin Count at Week 24 (FTP), Week 48 (STP), and Week 104 (IFUP)",
+       "description": "Blood samples of participants were collected for assessment of hemoglobin count. Change from Baseline (Week 0 for the FTP, Week 24 for the STP, and Week 0 for the IFUP) in hemoglobin was calculated as the value at Visit 10 (Week 24) for the FTP, the value at Visit 17 (Week 48) for the STP, and the value at Visit 26 (Week 104) for the IFUP minus the value at Baseline.",
+       "timeFrame": "FTP: Visit 3 (Week 0) and Visit 10 (Week 24); STP: Visit 10 (Week 24) and Visit 17 (Week 48); IFUP: Visit 26 (Week 104)"
+      },
+      {
+       "measure": "Change From Baseline (Week 0 for the FTP, Week 24 for the STP, and Week 0 for the IFUP) in Albumin at Week 24 (FTP), Week 48 (STP), and Week 104 (IFUP)",
+       "description": "Blood samples of participants were collected for assessment of albumin count. Change from Baseline (Week 0 for the FTP, Week 24 for the STP, and Week 104 for the IFUP) in albumin was calculated as the value at Visit 10 (Week 24) for the FTP, the value at Visit 17 (Week 48) for the STP, and the value at Visit 26 (Week 104) for the IFUP minus the value at Baseline.",
+       "timeFrame": "FTP: Visit 3 (Week 0) and Visit 10 (Week 24); STP: Visit 10 (Week 24) and Visit 17 (Week 48); IFUP: VIsit 26 (Week 104)"
+      },
+      {
+       "measure": "Change From Baseline (Week 0 for the FTP, Week 24 for the STP, and Week 0 for the IFUP) in Alkaline Phosphatase, Aspartate Aminotransferase (AST), and Alanine Transaminase (ALT) at Week 24 (FTP), Week 48 (STP), and Week 104 (IFUP)",
+       "description": "Blood samples of participants were collected for the assessment of alkaline phosphatase, AST, and ALT. Change from Baseline (Week 0 for the FTP, Week 24 for the STP, and Week 0 for the IFUP) was calculated as the value at Visit 10 (Week 24) for the FTP, the value at Visit 17 (Week 48) for the STP, and the value at Visit 26 (Week 104) for the IFUP minus the value at Baseline.",
+       "timeFrame": "FTP: Visit 3 (Week 0) and Visit 10 (Week 24); STP: Visit 10 (Week 24) and Visit 17 (Week 48); IFUP: up to Visit 26 (Week 104)"
+      },
+      {
+       "measure": "Change From Baseline (Week 0 for the FTP, Week 24 for the STP, and Week 0 for the IFUP) in Bicarbonate, Glucose, Potassium, Sodium, and Urea at Week 24 (FTP), Week 48 (STP), and Week 104 (IFUP)",
+       "description": "Blood samples of participants were collected for the assessment of bicarbonate, glucose, potassium, and urea. Change from Baseline (Week 0 for the FTP, Week 24 for the STP, and Week 0 for the IFUP) was calculated as the value at Visit 10 (Week 24) for the FTP, the value at Visit 17 (Week 48) for the STP, and the value at Visit 26 (Week 104) for the IFUP minus the value at Baseline.",
+       "timeFrame": "FTP: Visit 3 (Week 0) and Visit 10 (Week 24); STP: Visit 10 (Week 24) and Visit 17 (Week 48); IFUP: up to Visit 26 (Week 104)"
+      },
+      {
+       "measure": "Change From Baseline (Week 0 for the FTP,Week 24 for the STP, and Week 0 for the IFUP) in Bilirubin and Creatinine at Week 24 (FTP), Week 48 (STP), and Week 104 (IFUP)",
+       "description": "Blood samples of participants were collected for the assessment of bilirubin and creatinine. Change from Baseline (Week 0 for the FTP, Week 24 for the STP, and Week 0 for the IFUP) was calculated as the value at Visit 10 (Week 24) for the FTP, the value at Visit 17 (Week 48) for the STP, and the value at Visit 26 (Week 104) for the IFUP minus the value at Baseline.",
+       "timeFrame": "FTP: Visit 3 (Week 0) and Visit 10 (Week 24); STP: Visit 10 (Week 24) and Visit 17 (Week 48); IFUP: up to Visit 26 (Week 104)"
+      },
+      {
+       "measure": "Change From Baseline (Week 0 for the FTP, Week 24 for the STP, and Week 0 for the IFUP) in Immunoglobins at Week 24 (FTP), Week 48 (STP), and Week 104 (IFUP)",
+       "description": "Blood samples of participants were collected for the assessment of antibodies produced by B-cells (immunoglobins): immunoglobulin A, immunoglobin G, and immunoglobin M. Change from Baseline (Week 0 for the FTP, Week 24 for the STP, and Week 0 for the IFUP) was calculated as the value at Visit 10 (Week 24) for the FTP, the value at Visit 17 (Week 48) for the STP, and the value at Visit 26 (Week 104) for the IFUP minus the value at Baseline.",
+       "timeFrame": "FTP: Visit 3 (Week 0) and Visit 10 (Week 24); STP: Visit 10 (Week 24) and Visit 17 (Week 48); IFUP: up to Visit 26 (Week 104)"
+      },
+      {
+       "measure": "Change From Baseline (Week 0 for the FTP and Week 24 for the STP) in Blood Pressure (BP) at Week 24 (FTP) and Week 48 (STP)",
+       "description": "Maximum (systolic) and minimum (diastolic) BP were assessed prior to infusion. Change from Baseline (Week 0 for the FTP and Week 24 for the STP) was calculated as the value at Visit 10 (Week 24) for the FTP and the value at Visit 17 (Week 48) for the STP minus the value at Baseline.",
+       "timeFrame": "FTP: Visit 3 (Week 0) and Visit 10 (Week 24); STP: Visit 10 (Week 24) and Visit 17 (Week 48)"
+      },
+      {
+       "measure": "Change From Baseline (Week 0 for the FTP and Week 24 for the STP) in Pulse Rate at Week 24 (FTP) and Week 48 (STP)",
+       "description": "The pulse rate of each participant was assessed prior to infusion. Change from Baseline (Week 0 for the FTP and Week 24 for the STP) was calculated as the value at Visit 10 (Week 24) for the FTP and the value at Visit 17 (Week 48) for the STP minus the value at Baseline.",
+       "timeFrame": "FTP: Visit 3 (Week 0) and Visit 10 (Week 24); STP: Visit 10 (Week 24) and Visit 17 (Week 48)"
+      },
+      {
+       "measure": "Change From Baseline (Week 0 for the FTP and Week 24 for the STP) in Temperature at Week 24 (FTP) and Week 48 (STP)",
+       "description": "The temperature of each participant was assessed prior to infusion. Change from Baseline (Week 0 for the FTP and Week 24 for the STP) was calculated as the value at Visit 10 (Week 24) for the FTP and the value at Visit 17 (Week 48) for the STP minus the value at Baseline.",
+       "timeFrame": "FTP: Visit 3 (Week 0) and Visit 10 (Week 24); STP: Visit 10 (Week 24) and Visit 17 (Week 48)"
+      },
+      {
+       "measure": "Change From Baseline (Week 0 for the FTP and Week 24 for the STP) in Complement Activation (CH50) at Week 24 (FTP) and Week 48 (STP)",
+       "description": "Blood samples of participants were collected for CH50 prior to and 2 hours after dosing, and the samples were sent to a Central Laboratory for analysis: Bio Analytical Research Corporation (BARC). Change from Baseline (Week 0 for the FTP; Week 24 for the STP) was calculated as the value at Weeks 24 (FTP) and 48 (STP) minus the value at Baseline. Ofa depletes (induces the cell death of) B cells. When Ofa binds to a B cell, it induces complement CH50, which in turn causes cell death via cytotoxicity. Therefore, the CH50 levels were measured to ensure that CH50 was being appropriately activated.",
+       "timeFrame": "FTP: Visit 3 (Week 0) and Visit 10 (Week 24); STP: Visit 10 (Week 24) and Visit 17 (Week 48)"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "Number of the Indicated Types of Lesions (Ls) Assessed Per Magnetic Resonance Imaging (MRI)",
+       "description": "The MRI scan was performed prior to dosing and could be performed up to 4 days prior to Visits 3 and 10. An IDMC reviewed the data. T1 enhancing Ls are enhanced by gadolinium, are considered representative of disease activity/inflammation, and may signify a relapse. Measurement of these Ls is comparative from visit to visit. \"Total T1 enhancing Ls\" represent the total of the new T1 enhancing Ls over the entire study period. T2 L measurements measure all Ls on the brain in terms of volume and size, measuring for new or enlarging Ls. T1 hypointensive Ls are areas of permanent damage.",
+       "timeFrame": "FTP: From Visit 3 (Week 0) up to Visit 10 (Week 24); STP: From Visit 10 (Week 24) up to Visit 17 (Week 48); IFUP: up to Visit 26 (Week 104)"
+      },
+      {
+       "measure": "Total Volume of T2 Lesions at Week 24 and Week 48",
+       "description": "The MRI scan should be performed prior to dosing and can be performed up to 4 days prior to Visits 3 and 10. An IDMC reviewed the data. The volume of T2 lesions was not a cumulative volume, but the volume measured at Visit 10 and Visit 17. T2 lesion measurements measure all lesions on the brain in terms of volume and size, measuring for new lesions or enlarging lesions.",
+       "timeFrame": "Visit 10 (Week 24) and Visit 17 (Week 48)"
+      },
+      {
+       "measure": "Ofa Drug Concentration After the First (Visit 3), Second (Visit 4), Third (Visit 10), and Fourth (Visit 11) Intravenous (i.v.) Infusions",
+       "description": "The peripheral blood for each participant was collected and analyzed for the concentration of the drug in serum. There were four infusions in the study; the third infusion at Visit 10 represents the first infusion of the second treatment period (Weeks 24-48). Data are presented for the predose concentrations.",
+       "timeFrame": "Visit 3 (Week 0), Visit 4 (Week 2), Visit 10 (Week 24), and Visit 11 (Week 26). Samples were drawn predose, immediately following the end of infusion, 10 minutes after infusion, 1 hour after infusion, and 2 hours after infusion."
+      },
+      {
+       "measure": "The Maximum Observed Plasma Concentration (Cmax) After the First (Visit 3), Second (Visit 4), Third (Visit 10), and Fourth (Visit 11) i.v. Infusions",
+       "description": "The peripheral blood for each participant was collected and analyzed for Cmax after the first, second, third, and fourth i.v. infusions. Assessment was performed using the noncompartmental method (this analysis is highly dependent on the estimation of total drug exposure).",
+       "timeFrame": "Visit 3 (Week 0), Visit 4, (Week 2), Visit 10 (Week 24), and Visit 11 (Week 26). Samples were drawn predose, immediately following the end of infusion, 10 minutes after infusion, 1 hour after infusion, and 2 hours after infusion."
+      },
+      {
+       "measure": "The Area Under the Plasma Concentration-time Curve From Time Zero to the Last Quantifiable Time Point (AUC(0-t)) After the First (Visit 3), Second (Visit 4), Third (Visit 10), and Fourth (Visit 11) i.v. Infusions",
+       "description": "The peripheral blood for each participant was collected and analyzed to estimate the area under the plasma concetration-time curve, AUC(0-t), and was assessed using the non-compartmental method.",
+       "timeFrame": "Visit 3 (Week 0), Visit 4 (Week 2), Visit 10 (Week 24), and Visit 11 (Week 26). Samples were drawn predose, immediately following the end of infusion, 10 minutes after infusion, 1 hour (hr) after infusion, and 2 hours after infusion."
+      },
+      {
+       "measure": "Time to Reach Cmax (Tmax) After the First (Visit 3), Second (Visit 4), Third (Visit 10), and Fourth (Visit 11) i.v. Infusions",
+       "description": "The peripheral blood for each participant was collected and analyzed for tmax.",
+       "timeFrame": "Visit 3 (Week 0), Visit 4 (Week 2),Visit 10 (Week 24), and Visit 11 (Week 26). Samples were drawn predose, immediately following the end of infusion, 10 minutes after infusion, 1 hour after infusion, and 2 hours after infusion."
+      },
+      {
+       "measure": "Clearance of Ofa Over the Course of Weeks 0-2 and 24-26",
+       "description": "The peripheral blood for each participant was collected and analyzed for clearance. Clearance is the measure of efficiency with which a drug is irreversibly removed form the body. The average clearance over the course of Weeks 0-2 and 24-26 is reported.",
+       "timeFrame": "Weeks 0-2 and 24-26"
+      },
+      {
+       "measure": "The Volume of Distribution at Steady State (Vss) of Ofatumumab Over the Course of Weeks 0-2 and 24-26",
+       "description": "The peripheral blood for each participant was collected and analyzed for Vss. The average Vss over the course of Weeks 0-2 and 24-26 is reported.",
+       "timeFrame": "Weeks 0-2 and 24-26"
+      },
+      {
+       "measure": "Half Life (t1/2) of Ofatumumab in the Terminal Elimination Phase Over the Course of Weeks 0-2 and 24-26",
+       "description": "The peripheral blood for each participant was collected and analyzed for half life. Half life is defined as the period of time required for the amount of drug in the body to be reduced by half. The average t1/2 over the course of Weeks 0-2 and 24-26 is reported.",
+       "timeFrame": "Weeks 0-2 and 24-26"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients with definite diagnosis of relapsing-remitting MS according to McDonald criteria\n* Patients with:\n* At least two confirmed relapses within the last 24 months or\n* At least one confirmed relapse within the last 12 months or\n* One confirmed relapse between 12 and 24 months prior to screening, and at least one documented T1 Gd-enhancing lesion on an MRI performed within 12 months prior to screening.\n* Patients with disability equivalent to Expanded Disability Status Scale (EDSS) score of 0-5.0 (both included) at screening\n* Neurologically stable patients with no evidence of relapse for at least 30 days prior to start of Screening and during the Screening Phase\n* Female patients must be either post-menopausal, surgically incapable of bearing children or practicing an acceptable method of birth control e.g. hormonal contraceptives, intrauterine device, spermicide and barrier as long as they are on trial medication and for a period of 1 year following the last infusion of trial drug. Females of childbearing potential must have a negative pregnancy test at screening visit prior to entry into the treatment period\n* Following receipt of verbal and written information about the trial, the patient must provide signed informed consent before any trial related activity is carried out.\n\nExclusion Criteria:\n\n* Diagnosis of Secondary Progressive Multiple Sclerosis (SPMS), Primary Progressive Multiple Sclerosis (PPMS) or Progressive Relapsing Multiple Sclerosis (PRMS) or Neuromyelitis optica\n* Neurological findings consistent with Progressive Multifocal Leukoencephalopathy (PML) or confirmed PML\n* Findings on brain MRI scan indicating any other clinically significant brain abnormality other than MS\n* Patients unable to undergo MRI scans (e.g. due to pacemaker, severe claustrophobia, hypersensitivity to contrast media) or who lack adequate peripheral venous access\n* Patients who have had the following treatments:\n* Lymphocyte-depleting therapies (e.g. alemtuzumab (Campath®), anti-Cluster of Differentiation (CD4), cladribine, total body irradiation, bone marrow transplantation), mitoxantrone or cyclophosphamide at any time\n* Anti-CD20 treatments or any monoclonal antibodies at any time\n* Immunoglobulin, azathioprine, cyclosporine, tacrolimus or other immunosuppressive agents, immunomodulatory agents or plasma exchange within six months prior to randomization in the trial apart from Glatiramer Acetate and Interferon Beta (IFN-b).\n* Glatiramer Acetate or IFN-b within three months prior to the randomization in the trial.\n* Glucocorticoids or Adrenocorticotropic Hormone (ACTH) within one month prior to the screening in the trial.\n* Receipt of a live vaccine within one month prior to screening in the trial.\n* Plasmapheresis for treatment of relapses within 2 months prior to randomization in the trial.\n* Initiation of therapy with Statins or hormone replacement treatment within one month or less prior to screening in the trial.\n* Patients who have received other disease modifying therapies for MS may be allowed on a case to case basis after discussion with the sponsors medical monitor\n* Past or current history of medically significant adverse effects (including allergic reactions) from:\n* Cetirizine\n* Prednisolone\n* Paracetamol/acetaminophen\n* Plasma proteins or a known hypersensitivity to components of the investigational product.\n* Past or current malignancy, except for\n* Cervical carcinoma Stage 1B or less\n* Non-invasive basal cell and squamous cell skin carcinoma\n* Cancer diagnoses with a complete response of a duration of \\> 5 years. Patients with a prior history of hematological malignancies are excluded regardless of response\n* Clinically significant cardiac disease, including acute myocardial infarction within six months from screening, unstable angina, congestive heart failure, previous venous or arterial thrombosis or arrhythmia requiring therapy.\n* Electrocardiogram (ECG) showing significant abnormality that the treating investigator determines may jeopardize the subject's health (i.e. acute ischemia, left bundle branch or bifascicular block)\n* Significant concurrent, uncontrolled medical condition including, but not limited to, renal, hepatic, hematological, gastrointestinal, endocrine, immunodeficiency syndrome, pulmonary, cerebral, psychiatric or neurological disease which may impair their reliable participation in the trial or necessitate the use of medication not allowed by this protocol.\n* History of severe, clinically significant Central Nervous System (CNS) trauma (e.g. cerebral contusion, spinal cord compression) or a history or presence of myelopathy due to spinal cord compression by disk or vertebral disease\n* Chronic or ongoing active infectious disease requiring systemic treatment such as, but not limited to, chronic renal infection, chronic chest infection with bronchiectasis, tuberculosis and active Hepatitis C. Any previous serious infections should be discussed with the sponsors medical monitor (e.g. opportunistic or atypical infections)\n* Female patients who are pregnant or nursing.\n* Use of an investigational drug or other experimental therapy for a condition other than MS within 4 weeks prior to screening. Any prior use of an investigational drug or other experimental therapy for MS at any time should be discussed with the medical monitor.\n* Current participation in any other interventional clinical trial. Participation in non-interventional trial requires approval of the protocol by the sponsor\n* Serum vitamin B12 below lower limit of normal\n* Positive polymerase chain reaction (PCR) screening for John Cunningham Virus (JC Virus) as measured by qualitative plasma and/or white blood cell JCV DNA\n* Serologic evidence of Hepatitis B (HB) infection based on the results of testing for Hepatitis B Surface Antigen (HBsAg), anti- Hepatitis B Core (HBc) and anti- Hepatitis B Surface (HBs) antibodies with eligibility based on the results as follows:\n* Patients positive for HBsAg are excluded\n* Patients negative for HBsAg but positive for both anti-HBc and anti-HBs antibodies (indicating past infection) are eligible\n* Patients negative for HBsAg and anti-HBc antibody but positive for anti-HBs antibody (indicating past vaccination) are eligible\n* Patients negative for HBsAg and anti-HBs antibody but positive for anti-HBc antibody will require clarification of their status by testing for HB DNA, which if positive will exclude the patient from participation\n* Patient with documented vaccination against Hepatitis B (primary and secondary immunization and booster) will be considered eligible for the trial.\n* Positive serology for HIV\n* Screening laboratory values:\n* White Blood Cell (WBC) \\< 3.0 x 109/L\n* Neutrophils \\< 2 x 109/L\n* Platelets \\< 100 x 109/L\n* Circulating IgG level \\< lower limit of normal (according to central laboratory range)\n* Serum Alanine Aminotransferase (S-ALAT) \\> 2.5 times the upper limit of normal (according to central laboratory range)\n* Serum Alpha Fetoprotein (S-AP) \\> 2.0 times the upper limit of normal (according to central laboratory range)\n* Serum Aspartate Aminotransferase (ASAT) \\>3.0 times the upper limit of normal (according to central laboratory range)\n* Bilirubin \\> 1.5 times the upper limit of normal (according to central laboratory range)\n* S-creatinine \\> the upper limit of normal (according to central laboratory range)\n* CD4 count \\<500 cells/mm3, CD4:CD8 \\<0.9\n* Patients known or suspected of not being able to comply with a trial protocol (e.g. due to alcoholism, drug dependency or psychological disorder).\n* Positive test for Hepatitis C antibody confirmed with a Hepatitis C real time (RT) PCR assay.\n\nPatients who are positive for Hepatitis C antibody and negative when the Hepatitis C RT PCR assay is performed will be eligible for the study. Patients who are positive for Hepatitis C antibody and have a positive or indeterminate result when the Hepatitis C RT PCR assay is performed will not be eligible for the study.\n\n* Positive test results for tuberculosis using the QuantiFERON test and/or Chest X-ray findings suggestive of tuberculosis (TB). For patients who have had a Chest X-ray performed within the past 6 months without any findings indicative of TB, QuantiFERON test alone may be performed.",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "maximumAge": "55 Years",
+     "stdAges": [
+      "ADULT"
+     ]
+    },
+    "contactsLocationsModule": {
+     "overallOfficials": [
+      {
+       "name": "GSK Clinical Trials",
+       "affiliation": "GlaxoSmithKline",
+       "role": "STUDY_DIRECTOR"
+      }
+     ]
+    }
+   },
+   "derivedSection": {
+    "miscInfoModule": {
+     "versionHolder": "2026-12-18",
+     "removedCountries": [
+      "Belgium",
+      "Czechia",
+      "Denmark",
+      "Germany",
+      "Poland",
+      "Serbia",
+      "Serbia and Montenegro",
+      "Sweden",
+      "United Kingdom"
+     ]
+    },
+    "conditionBrowseModule": {
+     "meshes": [
+      {
+       "id": "D009103",
+       "term": "Multiple Sclerosis"
+      }
+     ],
+     "ancestors": [
+      {
+       "id": "D020278",
+       "term": "Demyelinating Autoimmune Diseases, CNS"
+      },
+      {
+       "id": "D020274",
+       "term": "Autoimmune Diseases of the Nervous System"
+      },
+      {
+       "id": "D009422",
+       "term": "Nervous System Diseases"
+      },
+      {
+       "id": "D003711",
+       "term": "Demyelinating Diseases"
+      },
+      {
+       "id": "D001327",
+       "term": "Autoimmune Diseases"
+      },
+      {
+       "id": "D007154",
+       "term": "Immune System Diseases"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT01440101",
+     "orgStudyIdInfo": {
+      "id": "101MS203"
+     },
+     "organization": {
+      "fullName": "Biogen",
+      "class": "INDUSTRY"
+     },
+     "briefTitle": "Natalizumab (BG00002, Tysabri) Study in Japanese Participants With Relapsing-Remitting Multiple Sclerosis (RRMS)",
+     "officialTitle": "Multicenter Study of BG00002 in Japanese Subjects With RRMS, Consisting of a Multiple-Dose, Open-Label Evaluation of Its Safety, Tolerability, Pharmacokinetics and Pharmacodynamics (Part A) and a Randomized, Double-Blind, Placebo-Controlled, Multiple-Dose Evaluation of Safety and Efficacy (Part B)",
+     "acronym": "Tysabri Japan"
+    },
+    "statusModule": {
+     "statusVerifiedDate": "2014-10",
+     "overallStatus": "COMPLETED",
+     "expandedAccessInfo": {
+      "hasExpandedAccess": false
+     },
+     "startDateStruct": {
+      "date": "2010-11"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2012-08",
+      "type": "ACTUAL"
+     },
+     "completionDateStruct": {
+      "date": "2012-08",
+      "type": "ACTUAL"
+     },
+     "studyFirstSubmitDate": "2011-04-14",
+     "studyFirstSubmitQcDate": "2011-09-22",
+     "studyFirstPostDateStruct": {
+      "date": "2011-09-26",
+      "type": "ESTIMATED"
+     },
+     "resultsFirstSubmitDate": "2014-09-15",
+     "resultsFirstSubmitQcDate": "2014-10-20",
+     "resultsFirstPostDateStruct": {
+      "date": "2014-10-21",
+      "type": "ESTIMATED"
+     },
+     "lastUpdateSubmitDate": "2014-10-20",
+     "lastUpdatePostDateStruct": {
+      "date": "2014-10-21",
+      "type": "ESTIMATED"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "responsibleParty": {
+      "type": "SPONSOR"
+     },
+     "leadSponsor": {
+      "name": "Biogen",
+      "class": "INDUSTRY"
+     }
+    },
+    "oversightModule": {
+     "oversightHasDmc": true
+    },
+    "descriptionModule": {
+     "briefSummary": "The primary objective of Part A is to determine the safety and tolerability of natalizumab administered over 24 weeks in Japanese participants with relapsing-remitting multiple sclerosis (MS). The endpoints for this will include assessment of adverse evetns (AEs), changes in laboratory evaluations, vital signs, Expanded Disability Status Scale (EDSS) scores, and changes in physical and neurological examination findings. The secondary objectives of Part A are to characterize the pharmacokinetics (PK) profile and pharmacodynamics (PD) of natalizumab.\n\nThe primary objective of Part B is to determine if natalizumab, when compared to placebo, is effective in treating Japanese participants with relapsing-remitting MS, as measured by new active lesions on cranial magnetic resonance imaging (MRI) scans over 24 weeks. New active lesions are the sum of the gadolinium-enhancing (Gd+) lesions and any new or newly-enlarging T2-hyperintense lesions that do not enhance. The primary endpoint is the rate of development of new active lesions over 24 weeks.\n\nSecondary objectives of Part B are to determine over 24 weeks whether natalizumab, when compared to placebo, is effective in reducing the frequency of clinical exacerbations, reducing the number of Gd+ lesions, reducing the number of new or newly-enlarging T2-hyperintense lesions on brain MRI scans, increasing the proportion of relapse-free participants, and improving outcomes on visual analog scale (VAS) assessing the participant's global impression of his/her well-being. Additional objectives are to assess the safety and tolerability, the incidence of serum antibodies to natalizumab and the PK profile of natalizumab.",
+     "detailedDescription": "This multicenter study has 2 parts and is designed to provide data in Japanese participants, as required for registration of natalizumab (BG00002) in Japan. Part A will consist of an open-label cohort of 12 participants who will receive 300 mg natalizumab intravenously (IV) every 4 weeks over a 6-month treatment period. Part B will consist of a double-blind, placebo-controlled cohort of approximately 90 participants randomized in a ratio of 1:1 to receive IV infusions of placebo or 300 mg BG00002 every 4 weeks over a 6-month period."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Multiple Sclerosis"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE2",
+      "PHASE3"
+     ],
+     "designInfo": {
+      "allocation": "RANDOMIZED",
+      "interventionModel": "PARALLEL",
+      "primaryPurpose": "TREATMENT",
+      "maskingInfo": {
+       "masking": "QUADRUPLE",
+       "whoMasked": [
+        "PARTICIPANT",
+        "CARE_PROVIDER",
+        "INVESTIGATOR",
+        "OUTCOMES_ASSESSOR"
+       ]
+      }
+     },
+     "enrollmentInfo": {
+      "count": 106,
+      "type": "ACTUAL"
+     }
+    },
+    "armsInterventionsModule": {
+     "armGroups": [
+      {
+       "label": "Double-blind Natalizumab 300 mg",
+       "type": "EXPERIMENTAL",
+       "description": "300 mg IV infusions of natalizumab over 60 minutes every 4 weeks for 20 weeks",
+       "interventionNames": [
+        "Drug: Natalizumab (BG00002)"
+       ]
+      },
+      {
+       "label": "Double-blind Placebo",
+       "type": "PLACEBO_COMPARATOR",
+       "description": "IV infusions of placebo over 60 minutes every 4 weeks for 20 weeks",
+       "interventionNames": [
+        "Drug: Placebo"
+       ]
+      },
+      {
+       "label": "Open-label Natalizumab",
+       "type": "EXPERIMENTAL",
+       "description": "300 mg IV infusions of natalizumab over 60 minutes every 4 weeks for 20 weeks",
+       "interventionNames": [
+        "Drug: Natalizumab (BG00002)"
+       ]
+      }
+     ],
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "Natalizumab (BG00002)",
+       "armGroupLabels": [
+        "Double-blind Natalizumab 300 mg",
+        "Open-label Natalizumab"
+       ],
+       "otherNames": [
+        "Tysabri"
+       ]
+      },
+      {
+       "type": "DRUG",
+       "name": "Placebo",
+       "armGroupLabels": [
+        "Double-blind Placebo"
+       ]
+      }
+     ]
+    },
+    "outcomesModule": {
+     "primaryOutcomes": [
+      {
+       "measure": "Part A: Number of Participants With Adverse Events (AEs)",
+       "description": "AE=any untoward medical occurrence that did not necessarily have a causal relationship with this treatment. Serious AE (SAE)=any untoward medical occurrence that at any dose: resulted in death; in the view of the Investigator, was a life threatening event; required inpatient hospitalization or prolongation of existing hospitalization; resulted in persistent or significant disability/incapacity; resulted in a congenital anomaly/birth defect; or any other medically important event that, in the opinion of the Investigator, may have jeopardized the participant or may have required intervention to prevent one of the other outcomes listed in the definition above. Events were categorized as related or not related; severity was categorized as mild, moderate, or severe.",
+       "timeFrame": "Baseline (Week 0) to Week 24"
+      },
+      {
+       "measure": "Part B: Rate of Development of New Active Lesions Over 24 Weeks",
+       "description": "New active lesions were the sum of the gadolinium-enhancing (Gd+) lesions and any new or newly enlarging T2 hyperintense lesions that did not enhance as seen on cranial magnetic resonance imaging (MRI) scans. The rate is calculated for each participant as the ordinary least squares slope of the cumulative new active lesions over time.",
+       "timeFrame": "Baseline (Week 0) to Week 24"
+      }
+     ],
+     "secondaryOutcomes": [
+      {
+       "measure": "Part B: Cumulative Number of New Active Lesions Over 24 Weeks",
+       "timeFrame": "Baseline (Week 0) to Week 24"
+      },
+      {
+       "measure": "Part B: Adjusted Annualized Relapse Rate Over 24 Weeks",
+       "description": "The frequency of clinical exacerbations over 24 weeks was assessed using an annualized relapse rate that was calculated for each treatment group as the total number of relapses experienced in the group over the 24 weeks of treatment, divided by the total number of subject-years followed in the study. Obtained from a Poisson regression model, adjusted for the baseline relapse rate.",
+       "timeFrame": "Week 24"
+      },
+      {
+       "measure": "Part B: Cumulative Number of Gd+ Lesions Over 24 Weeks",
+       "timeFrame": "Baseline (Week 0) to Week 24"
+      },
+      {
+       "measure": "Part B: Cumulative Number Of New Or Newly Enlarging, Non-Enhancing T2-Hyperintense Lesions Over 24 Weeks",
+       "timeFrame": "Baseline (Week 0) to Week 24"
+      },
+      {
+       "measure": "Part B: Number of Participants Who Were Relapse Free Over 24 Weeks",
+       "description": "Participants were categorized as relapse free=yes, relapse free=no, or relapse free=unknown. The category of relapse free=unknown includes participants who withdrew from the study and did not experience a relapse prior to withdrawal.",
+       "timeFrame": "Baseline (Week 0) to Week 24"
+      },
+      {
+       "measure": "Part B: Change From Baseline to Weeks 12 and 24 in the Global Assessment of Well-Being As Assessed by Participants Using a Visual Analog Scale (VAS)",
+       "description": "The participant's self-rating of global impression of his/her well-being was assessed with a VAS. The instrument ranged from 0 to 100 (mm), where a score of 0 denoted 'poor' and a score of 100 denoted 'excellent.'",
+       "timeFrame": "Baseline (Week 0), Week 12, Week 24"
+      },
+      {
+       "measure": "Part A: Concentration of Natalizumab in Serum",
+       "description": "The concentration of BG00002 in serum was determined using an Enzyme Linked Immunosorbent Assay (ELISA).",
+       "timeFrame": "Week 0: pre-dose, post-dose and 2, 24, 48 and 96 hours post-dose; 7, 14, and 21 days post-dose; Weeks 4, 8, 12, and 16: pre-dose; Week 20 pre-dose, post-dose, and 2, 24, 48 and 96 hours post-dose; 7, 14, 21, and 28 days post-dose"
+      },
+      {
+       "measure": "Part B: Concentration of Natalizumab in Serum",
+       "description": "The concentration of BG00002 in serum was determined using an Enzyme Linked Immunosorbent Assay (ELISA).",
+       "timeFrame": "Baseline (Week 0), Week 12, Week 24"
+      },
+      {
+       "measure": "Part A: Pharmacokinetic (PK) Profile of Natalizumab in Serum: Cmax",
+       "description": "Observed maximum concentration (Cmax) was calculated using non-compartmental methods.",
+       "timeFrame": "Dose 1/Week 0: pre-dose, post-dose and 4, 24, 48 and 96 hours post-dose; Dose 6/Week 20 pre-dose, post-dose, and 4, 24, 48 and 96 hours post-dose; 7, 14, and 21 days post-dose"
+      },
+      {
+       "measure": "Part A: Pharmacokinetic (PK) Profile of Natalizumab in Serum: AUC(0-last) and (0-AUC∞)",
+       "description": "Area under the curve to the last measurable concentration (AUC\\[0-last\\]); and area under the curve extrapolated to infinity (0-AUC∞) were calculated using non-compartmental methods.",
+       "timeFrame": "Dose 1/Week 0: pre-dose, post-dose and 4, 24, 48 and 96 hours post-dose; Dose 6/Week 20 pre-dose, post-dose, and 4, 24, 48 and 96 hours post-dose; 7, 14, and 21 days post-dose"
+      },
+      {
+       "measure": "Part A: Pharmacokinetic (PK) Profile of Natalizumab in Serum: Tmax and T1/2",
+       "description": "Time to maximum concentration (Tmax) and half-life (T1/2) were calculated using non-compartmental methods.",
+       "timeFrame": "Dose 1/Week 0: pre-dose, post-dose and 4, 24, 48 and 96 hours post-dose; Dose 6/Week 20 pre-dose, post-dose, and 4, 24, 48 and 96 hours post-dose; 7, 14, and 21 days post-dose"
+      },
+      {
+       "measure": "Part A: Pharmacokinetic (PK) Profile of Natalizumab in Serum: Vd",
+       "description": "Volume of distribution (Vd) was calculated using non-compartmental methods.",
+       "timeFrame": "Dose 1/Week 0: pre-dose, post-dose and 4, 24, 48 and 96 hours post-dose; Dose 6/Week 20 pre-dose, post-dose, and 4, 24, 48 and 96 hours post-dose; 7, 14, and 21 days post-dose"
+      },
+      {
+       "measure": "Part A: Pharmacokinetic (PK) Profile of Natalizumab in Serum: CL",
+       "description": "Systemic clearance (CL) was calculated using non-compartmental methods.",
+       "timeFrame": "Dose 1/Week 0: pre-dose, post-dose and 4, 24, 48 and 96 hours post-dose"
+      },
+      {
+       "measure": "Part B: Status of Serum Antibodies to Natalizumab",
+       "description": "Persistent positivity is defined as 2 positive results separated by at least 6 to 12 weeks.",
+       "timeFrame": "Baseline (Week 0) and Week 24"
+      },
+      {
+       "measure": "Part B: Number of Participants With Adverse Events (AEs)",
+       "description": "AE=any untoward medical occurrence that did not necessarily have a causal relationship with this treatment. Serious AE (SAE)=any untoward medical occurrence that at any dose: resulted in death; in the view of the Investigator, was a life threatening event; required inpatient hospitalization or prolongation of existing hospitalization; resulted in persistent or significant disability/incapacity; resulted in a congenital anomaly/birth defect; or any other medically important event that, in the opinion of the Investigator, may have jeopardized the participant or may have required intervention to prevent one of the other outcomes listed in the definition above. Events were categorized as related or not related; severity was categorized as mild, moderate, or severe.",
+       "timeFrame": "Baseline (Week 0) to Week 24"
+      },
+      {
+       "measure": "Part A: Natalizumab Binding Saturation Of α4 Integrin Sites On Peripheral Blood Mononuclear Cells (PBMC)",
+       "description": "Pharmacodynamic activity was assessed by measuring the degree of saturation by BG00002 of the very late antigen-4 (VLA-4, also known as α4β1 integrin) receptor on peripheral blood mononuclear cell populations. This was accomplished by staining cells with phycoerythrin-conjugated anti-human immunoglobulin G4 (IgG4) antibody (hIgG4-PE) to label the cell-bound BG00002, followed by flow cytometric detection and quantification.",
+       "timeFrame": "Pre-dose; 4 hours post-dose; 7, 14, 21, and 28 days post-dose; Weeks 8, 12, and 16: pre-dose; Week 20: pre-dose; 4 hours post-dose; 7, 14, 21, and 28 days post-dose"
+      },
+      {
+       "measure": "Part A: Summary of Lymphocyte Counts Over Time",
+       "timeFrame": "Baseline [Week 0]); 28 days post-dose; Weeks 12, 24, and 32 (follow-up)"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "eligibilityCriteria": "Part A\n\nKey Inclusion Criteria:\n\n* Must give written informed consent and any authorizations required by local law.\n* Must have a diagnosis of relapsing-remitting MS, as defined by the revised McDonald criteria 1 through 4 (Polman et al, 2005). All other possible neurologic diagnoses must have been reasonably excluded by means of laboratory and/or imaging studies, in the opinion of the Investigator.\n* Japanese men and women aged 18 to 65, inclusive, at the time of informed consent.\n* All male subjects and female subjects of childbearing potential must practice effective contraception during the study and be able to continue contraception for 12 weeks after their last dose of study treatment.\n* Must have an Expanded Disability Status Scale (EDSS) score between 0.0 and 6.0, inclusive.\n* Must have experienced at least 1 medically documented clinical exacerbation within 12 months of enrollment.\n* Must be willing to remain free from concomitant immunosuppressive or immunomodulatory treatment (including interferon beta \\[IFNβ\\] and chronic systemic corticosteroids) for the duration of the study.\n* Must have a baseline MRI, conducted within 35 calendar days prior to enrollment.\n\nKey Exclusion Criteria:\n\n* Diagnosis or history of neuromyelitis optica (NMO), e.g., a long spinal lesion extending over 3 or more vertebral bodies was detected, or the subject has a history of positive tests for anti-aquaporin-4 (anti-AQP4) antibodies.\n* The subject is considered by the Investigator to be immunocompromised, based on medical history, physical examination, laboratory testing, or prior immunosuppressive or immunomodulating treatment.\n* An MS exacerbation (relapse) within 30 days prior to enrollment or, in the opinion of the Investigator, the subject has not stabilized from a relapse prior to enrollment at Week 0.\n* History of malignancy.\n* Known history of, or positive test result for human immunodeficiency virus (HIV) infection.\n* Known history of or positive test result for hepatitis C virus or hepatitis B virus within the year prior to enrollment.\n* History of severe allergic or anaphylactic reactions or known drug hypersensitivity.\n* A clinically significant infectious illness within 30 days prior to enrollment.\n* Abnormal liver function test results at screening: alanine aminotransferase (ALT), or aspartate aminotransferase (AST) \\>2 times of the upper limit of normal (ULN) or bilirubin \\>1.5 times of the ULN during screening.\n* Previous treatment with natalizumab, any murine protein, or any other therapeutic monoclonal antibody.\n* Any prior treatment with any of the following medications: total lymphoid irradiation, cladribine, T-cell or T-cell receptor vaccination.\n* Treatment with immunosuppressant medications, e.g., azathioprine, cyclophosphamide, methotrexate, and fingolimod within 6 months prior to enrollment, or mitoxantrone and cyclosporine within 12 months prior to enrollment.\n* Treatment with any of the following medications or procedures within 6 months prior to enrollment: intravenous immunoglobulin (IVIg), plasmapheresis, or cytapheresis.\n* Treatment with immunomodulatory medications (including IFNβ and glatiramer acetate \\[GA\\]) within 2 weeks of enrollment.\n* Treatment with any of the following medications within 30 days of enrollment: intravenous corticosteroid treatment, systemic corticosteroid treatment, 4-aminopyridine or related products.\n* Participation in any other investigational treatment within the 6 months prior to enrollment or concurrent with this study.\n\nPart B\n\nKey Inclusion Criteria:\n\n* Must give written informed consent and any authorizations required by local law.\n* Must have a diagnosis of relapsing-remitting MS, as defined by the revised McDonald criteria 1 through 4 (Polman et al, 2005). All other possible neurologic diagnoses must have been reasonably excluded by means of laboratory and/or imaging studies, in the opinion of the Investigator.\n* Japanese men and women aged 18 to 65, inclusive, at the time of informed consent.\n* All male subjects and female subjects of childbearing potential must practice effective contraception during the study and be able to continue contraception for 12 weeks after their last dose of study treatment.\n* Must have an EDSS score between 0.0 and 5.5, inclusive.\n* Must have experienced at least 1 medically documented clinical exacerbation within 12 months of enrollment.\n* Must be willing to remain free from concomitant immunosuppressive or immunomodulatory treatment (including IFNβ and chronic systemic corticosteroids) for the duration of the study.\n* Prior to enrollment all subjects must have: a screening MRI, or documentation of an MRI within the subject's medical record within 1 year of the screening visit, which reveals 3 or more T2 hyperintense lesions consistent with MS, and a baseline MRI, conducted within 7 calendar days prior to enrollment, which reveals at least 1 MRI lesion consistent with MS.\n\nKey Exclusion Criteria\n\n* Diagnosis or history of NMO, e.g., a long spinal lesion extending over 3 or more vertebral bodies was detected, or the subject has a history of positive tests for anti-AQP4 antibodies.\n* The subject is considered by the Investigator to be immunocompromised, based on medical history, physical examination, laboratory testing, or prior immunosuppressive or immunomodulating treatment.\n* An MS exacerbation (relapse) within 30 days prior to enrollment or, in the opinion of the Investigator, the subject has not stabilized from a relapse prior to enrollment at Week 0.\n* History of malignancy.\n* Known history, or positive test result of HIV infection.\n* Known history of or positive test result for hepatitis C virus or hepatitis B virus within the year prior to Enrollment.\n* History of severe allergic or anaphylactic reactions or known drug hypersensitivity.\n* A clinically significant infectious illness within 30 days prior to Enrollment.\n* Abnormal liver function test results at screening: ALT or AST \\>2 times of the ULN or bilirubin \\>1.5 times of the ULN during screening.\n* Previous treatment with natalizumab, any murine protein, or any other therapeutic monoclonal antibody.\n* Any prior treatment with any of the following medications: total lymphoid irradiation, cladribine, T-cell or T-cell receptor vaccination.\n* Treatment with immunosuppressant medications, e.g., azathioprine, cyclophosphamide, methotrexate, and fingolimod within 6 months prior to enrollment, or mitoxantrone and cyclosporine within 12 months prior to enrollment.\n* Treatment with any of the following medications or procedures within 6 months prior to enrollment: IVIg, plasmapheresis, or cytapheresis.\n* Treatment with immunomodulatory medications (including IFNβ and GA) within 2 weeks of enrollment.\n* Treatment with any of the following medications within 30 days of enrollment: intravenous corticosteroid treatment, systemic corticosteroid treatment, 4-aminopyridine or related products.\n* Participation in any other investigational treatment within the 6 months prior to enrollment or concurrent with this study.\n\nNOTE: Other protocol defined inclusion/exclusion criteria may apply.",
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "maximumAge": "65 Years",
+     "stdAges": [
+      "ADULT",
+      "OLDER_ADULT"
+     ]
+    },
+    "contactsLocationsModule": {
+     "overallOfficials": [
+      {
+       "name": "Medical Director",
+       "affiliation": "Biogen",
+       "role": "STUDY_DIRECTOR"
+      }
+     ],
+     "locations": [
+      {
+       "facility": "Research Site",
+       "city": "Chiba",
+       "country": "Japan",
+       "geoPoint": {
+        "lat": 35.6,
+        "lon": 140.11667
+       }
+      },
+      {
+       "facility": "Research Site",
+       "city": "Fukuoka",
+       "country": "Japan",
+       "geoPoint": {
+        "lat": 33.6,
+        "lon": 130.41667
+       }
+      },
+      {
+       "facility": "Research Site",
+       "city": "Hiroshima",
+       "country": "Japan",
+       "geoPoint": {
+        "lat": 34.4,
+        "lon": 132.45
+       }
+      },
+      {
+       "facility": "Research Site",
+       "city": "Kawagoe",
+       "country": "Japan",
+       "geoPoint": {
+        "lat": 35.90861,
+        "lon": 139.48528
+       }
+      },
+      {
+       "facility": "Research Site",
+       "city": "Kyoto",
+       "country": "Japan",
+       "geoPoint": {
+        "lat": 35.02107,
+        "lon": 135.75385
+       }
+      },
+      {
+       "facility": "Research Site",
+       "city": "Morioka",
+       "country": "Japan",
+       "geoPoint": {
+        "lat": 39.7,
+        "lon": 141.15
+       }
+      },
+      {
+       "facility": "Research Site",
+       "city": "Niigata",
+       "country": "Japan",
+       "geoPoint": {
+        "lat": 37.92259,
+        "lon": 139.04125
+       }
+      },
+      {
+       "facility": "Research Site",
+       "city": "Osaka",
+       "country": "Japan",
+       "geoPoint": {
+        "lat": 34.69379,
+        "lon": 135.50107
+       }
+      },
+      {
+       "facility": "Research Site",
+       "city": "Otaku",
+       "country": "Japan"
+      },
+      {
+       "facility": "Research Site",
+       "city": "Sapporo",
+       "country": "Japan",
+       "geoPoint": {
+        "lat": 43.06667,
+        "lon": 141.35
+       }
+      },
+      {
+       "facility": "Research Site",
+       "city": "Sendai",
+       "country": "Japan",
+       "geoPoint": {
+        "lat": 38.26667,
+        "lon": 140.86667
+       }
+      },
+      {
+       "facility": "Research Site",
+       "city": "Suita",
+       "country": "Japan",
+       "geoPoint": {
+        "lat": 34.76143,
+        "lon": 135.51567
+       }
+      },
+      {
+       "facility": "Research Site",
+       "city": "Tokorozawa",
+       "country": "Japan",
+       "geoPoint": {
+        "lat": 35.79916,
+        "lon": 139.46903
+       }
+      },
+      {
+       "facility": "Research Site",
+       "city": "Tokyo",
+       "country": "Japan",
+       "geoPoint": {
+        "lat": 35.6895,
+        "lon": 139.69171
+       }
+      },
+      {
+       "facility": "Research Site",
+       "city": "Tsukuba",
+       "country": "Japan",
+       "geoPoint": {
+        "lat": 36.08333,
+        "lon": 140.11667
+       }
+      },
+      {
+       "facility": "Research Site",
+       "city": "Ube",
+       "country": "Japan",
+       "geoPoint": {
+        "lat": 33.94306,
+        "lon": 131.25111
+       }
+      },
+      {
+       "facility": "Research Site",
+       "city": "Yokohama",
+       "country": "Japan",
+       "geoPoint": {
+        "lat": 35.43333,
+        "lon": 139.65
+       }
+      }
+     ]
+    },
+    "referencesModule": {
+     "references": [
+      {
+       "pmid": "28104251",
+       "type": "DERIVED",
+       "citation": "Saida T, Kira JI, Kishida S, Yamamura T, Sudo Y, Ogiwara K, Tibung JT, Lucas N, Subramanyam M; Natalizumab Trial Principal Investigators. Efficacy, safety, and pharmacokinetics of natalizumab in Japanese multiple sclerosis patients: A double-blind, randomized controlled trial and open-label pharmacokinetic study. Mult Scler Relat Disord. 2017 Jan;11:25-31. doi: 10.1016/j.msard.2016.11.002. Epub 2016 Nov 11."
+      },
+      {
+       "pmid": "28078634",
+       "type": "DERIVED",
+       "citation": "Saida T, Kira JI, Kishida S, Yamamura T, Ohtsuka N, Dong Q, Tibung JT. Natalizumab for Achieving Relapse-Free, T1 Gadolinium-Enhancing-Lesion-Free, and T2 Lesion-Free Status in Japanese Multiple Sclerosis Patients: A Phase 2 Trial Subanalysis. Neurol Ther. 2017 Jun;6(1):153-159. doi: 10.1007/s40120-016-0062-4. Epub 2017 Jan 11."
+      }
+     ]
+    }
+   },
+   "derivedSection": {
+    "miscInfoModule": {
+     "versionHolder": "2026-12-18",
+     "removedCountries": [
+      "China"
+     ]
+    },
+    "conditionBrowseModule": {
+     "meshes": [
+      {
+       "id": "D009103",
+       "term": "Multiple Sclerosis"
+      }
+     ],
+     "ancestors": [
+      {
+       "id": "D020278",
+       "term": "Demyelinating Autoimmune Diseases, CNS"
+      },
+      {
+       "id": "D020274",
+       "term": "Autoimmune Diseases of the Nervous System"
+      },
+      {
+       "id": "D009422",
+       "term": "Nervous System Diseases"
+      },
+      {
+       "id": "D003711",
+       "term": "Demyelinating Diseases"
+      },
+      {
+       "id": "D001327",
+       "term": "Autoimmune Diseases"
+      },
+      {
+       "id": "D007154",
+       "term": "Immune System Diseases"
+      }
+     ]
+    },
+    "interventionBrowseModule": {
+     "meshes": [
+      {
+       "id": "D000069442",
+       "term": "Natalizumab"
+      }
+     ],
+     "ancestors": [
+      {
+       "id": "D061067",
+       "term": "Antibodies, Monoclonal, Humanized"
+      },
+      {
+       "id": "D000911",
+       "term": "Antibodies, Monoclonal"
+      },
+      {
+       "id": "D000906",
+       "term": "Antibodies"
+      },
+      {
+       "id": "D007136",
+       "term": "Immunoglobulins"
+      },
+      {
+       "id": "D007162",
+       "term": "Immunoproteins"
+      },
+      {
+       "id": "D001798",
+       "term": "Blood Proteins"
+      },
+      {
+       "id": "D011506",
+       "term": "Proteins"
+      },
+      {
+       "id": "D000602",
+       "term": "Amino Acids, Peptides, and Proteins"
+      },
+      {
+       "id": "D012712",
+       "term": "Serum Globulins"
+      },
+      {
+       "id": "D005916",
+       "term": "Globulins"
+      }
+     ]
+    }
+   },
+   "hasResults": true
+  }
+ ],
+ "nextPageToken": "ZVNj7o2Elu8o3lp9T82ju7LumpOQJJxqZPSs2Pg"
+}
